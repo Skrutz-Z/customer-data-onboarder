@@ -1,0 +1,11 @@
+fields:
+  customer_id: {required: true, unique: true, aliases: [account number]}
+  full_name: {required: true, aliases: [customer name]}
+  email: {type: email}
+  phone: {type: phone, aliases: [telephone]}
+  signup_date: {type: date, aliases: [created date]}
+  last_order_date: {type: date}
+  balance: {type: decimal, aliases: [amount due]}
+  order_count: {type: integer, aliases: [number of orders]}
+  active: {type: boolean}
+  plan: {type: enum, values: [Starter, Team, Enterprise]}

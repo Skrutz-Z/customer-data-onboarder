@@ -1,0 +1,9 @@
+Cust ID;Customer Name;E-mail;Mobile;Created;Last Order;Amt Due;# Orders;Active?;Tier;Notes
+A-100;Ana Silva;ana@example.com;+44 20 7946 0001;03/04/2026;12/09/2026;1.250,00;14;Y;Team;
+A-101;Ravi Rao;ravi@example.com;+44 20 7946 0002;05/06/2026;25/09/2026;(80,50);3;Y;Starter;VIP
+A-102;Mei Li;mei@example;+44 20 7946 0003;07/01/2026;01/10/2026;0,00;1;N;Starter;
+A-103;Tom Berg;tom@example.com;+44 20 7946 0004;09/02/2026;11/08/2026;12.400,75;220;Y;Enterprise;
+A-103;Tom Berg;tom@example.com;+44 20 7946 0004;09/02/2026;11/08/2026;12.400,75;220;Y;Enterprise;
+A-104;Sara Khan;sara@example.com;+44 20 7946 0005;10/03/2026;02/07/2026;TBD;9;Y;Team;call back
+A-105;Leo Costa;leo@example.com;+44 20 7946 0006;11/05/2026;30/06/2026;310,00;41;Y;Team;
+A-105;Leo Costa;leo@example.com;+44 20 7946 0006;11/05/2026;30/06/2026;95,00;41;N;Team;
